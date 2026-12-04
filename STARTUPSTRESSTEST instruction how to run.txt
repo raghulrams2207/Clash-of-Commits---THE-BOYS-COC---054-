@@ -1,0 +1,41 @@
+STARTUPSTRESSTEST | JUDGE QUICK START
+THE BOYS | Clash of Commits | PS-FIN-02
+
+RUN ON WINDOWS
+1. Install Python 3.13 from https://www.python.org/downloads/.
+2. Extract StartupStressTest_PS-FIN-02_Updated.zip. Open the folder that
+   contains app.py and requirements.txt. Type powershell in the File Explorer
+   address bar and press Enter to open PowerShell in that folder.
+3. Run these commands in order:
+
+   py -3.13 -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   .\.venv\Scripts\python.exe -m streamlit run app.py --server.address 127.0.0.1 --server.port 8513
+
+4. Open http://127.0.0.1:8513/ in your browser. Keep PowerShell open while
+   using the app. Press Ctrl+C in PowerShell to stop it.
+
+Internet access is needed for the first dependency install. The simulator,
+bundled datasets, inflation demo, and Built-in advisor then work offline
+without an account or API key. If port 8513 is busy, use 8514 in both the
+launch command and the browser address.
+
+TWO-MINUTE JUDGE DEMO
+1. On Home, click Open simulator. Keep the Demo workspace and Cloud kitchen
+   preset at their defaults. Click Run 1,000 simulations.
+2. Under Simulation results, compare Worst case, Realistic, and Best case.
+   In month 1, the realistic case averages 471.4 sales and needs 539 orders
+   to break even. Open Monthly sales, break-even, revenue, and cash burn
+   for the month-by-month figures.
+3. Under Cash stress test, check the base result of 35.0% simulated survival
+   and the London Strategic Edge inflation scenario at 21.8%. The baseline
+   needs INR 72,840 in additional cash to reach 90% simulated survival.
+   Survival means avoiding a cash shortfall over all 12 months.
+4. In Ask the advisor, choose Built-in and ask "How many orders do I need to
+   break even?" or "How much extra cash do I need for 90% survival?"
+
+OPTIONAL LOCAL AI
+Install and open Ollama for Windows (https://ollama.com/download/windows).
+Run ollama pull qwen2.5:1.5b in PowerShell. In Ask the advisor, select
+Ollama, refresh local models, and choose the installed model. The model
+download is separate from the ZIP. Built-in mode is ready for the judge demo.
